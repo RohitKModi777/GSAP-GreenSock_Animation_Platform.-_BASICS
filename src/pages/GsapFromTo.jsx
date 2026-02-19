@@ -1,6 +1,26 @@
+import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
+
 const GsapFromTo = () => {
   // TODO: Implement the gsap.fromTo() method
-
+   useGSAP(()=>{
+    gsap.fromTo('#red-box',{
+      x:0,
+      rotation:0,
+      borderRadius:'0%',
+      duration:1
+    },
+    {
+      x:250,
+      repeat:-1,
+      yoyo:true,
+      borderRadius:'50%',
+      rotation:360,
+      duration:1,
+      ease :'bounce-in'
+    })
+  },[])
+  
   return (
     <main>
       <h1>GsapFromTo</h1>
