@@ -2,7 +2,7 @@
     <a href="https://gsap-crash-course.vercel.app" target="_blank">
       <img src="public/preview.png" alt="Project Banner">
     </a>
-  <h3 align="center">GSAP Workshop (Starter)</h3>
+  <h3 align="center">GSAP for beginner</h3>
 </div>
 
 ##  <br /> 📋 <a name="table">Table of Contents</a>
@@ -14,7 +14,7 @@
 
 ##  <br /> <a name="introduction">✨ Introduction</a>
 
-Simple GSAP workshop showcasing various primary animations. GSAP (GreenSock Animation Platform) is a framework-agnostic JavaScript animation library used to create fluid and engaging animations.
+Simple GSAP showing various primary animations. GSAP (GreenSock Animation Platform) is a framework-agnostic JavaScript animation library used to create fluid and engaging animations.
 
 
 ##  <br /> <a name="tech-stack">⚙️ Tech Stack</a>
@@ -45,11 +45,8 @@ Make sure you have the following installed on your machine:
 
 <br/>**Cloning the Repository**
 
-
-```bash
-git clone https://github.com/JavaScript-Mastery-Pro/gsap-cc-starter.git
-cd gsap-cc-starter
-```
+git clone <repo-url>
+cd filename
 
 
 <br/>**Installation**
